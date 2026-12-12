@@ -1,0 +1,101 @@
+/* Sentrilox WordPress Admin Styles */
+.sx-wrap { max-width: 1180px; margin-top: 18px; }
+.sx-header {
+	background: #ffffff;
+	border: 1px solid #d5dfdc;
+	border-radius: 10px;
+	padding: 20px 24px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-bottom: 16px;
+}
+.sx-brand-row { display: flex; align-items: center; gap: 14px; }
+.sx-logo-badge {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	background: #0f5149;
+	color: #eef7f5;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 22px;
+	flex-shrink: 0;
+}
+.sx-header h1 { margin: 0 0 4px; padding: 0; font-size: 21px; font-weight: 700; color: #162428; }
+.sx-sub { margin: 0; color: #4b5e63; font-size: 13.5px; }
+.sx-header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.sx-header-actions .button-primary,
+.sx-card .button-primary {
+	background: #0f5149;
+	border-color: #0f5149;
+}
+.sx-header-actions .button-primary:hover,
+.sx-card .button-primary:hover {
+	background: #14665c;
+	border-color: #14665c;
+}
+.sx-info-strip {
+	background: #edf5f3;
+	border-left: 4px solid #0f5149;
+	border-radius: 6px;
+	padding: 12px 16px;
+	margin-bottom: 18px;
+	color: #1c3236;
+	font-size: 13.5px;
+	line-height: 1.55;
+}
+.sx-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 20px; align-items: start; }
+.sx-card {
+	background: #ffffff;
+	border: 1px solid #d5dfdc;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+.sx-card h2 { margin-top: 0; font-size: 16.5px; color: #162428; }
+.sx-plan-box {
+	background: #f5f9f8;
+	border: 1px solid #cfe0db;
+	border-radius: 8px;
+	padding: 12px 14px;
+	margin-top: 12px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.sx-pill {
+	display: inline-block;
+	padding: 2px 9px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 600;
+	margin-right: 6px;
+}
+.sx-pill-pass { background: #e3f5ee; color: #0f5149; }
+.sx-pill-warn { background: #fff4d6; color: #8a5a00; }
+.sx-pill-fail { background: #fdeaea; color: #9c2222; }
+.sx-pill-neutral { background: #e8efec; color: #31454a; }
+.sx-muted { color: #5b7075; font-size: 12px; }
+.sx-audit-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.sx-audit-item {
+	border: 1px solid #e1eae7;
+	border-left-width: 4px;
+	border-radius: 7px;
+	padding: 11px 13px;
+	background: #fbfcfb;
+}
+.sx-status-pass { border-left-color: #0f5149; }
+.sx-status-warn { border-left-color: #d49400; }
+.sx-status-fail { border-left-color: #c22e2e; }
+.sx-audit-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+.sx-audit-item p { margin: 0; font-size: 12.5px; color: #4b5e63; line-height: 1.45; }
+.sx-side-footer { margin-top: 16px; padding-top: 14px; border-top: 1px solid #e6eeec; }
+@media (max-width: 960px) {
+	.sx-grid { grid-template-columns: 1fr; }
+}
